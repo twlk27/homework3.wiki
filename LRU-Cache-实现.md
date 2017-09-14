@@ -1,5 +1,5 @@
-含义：Least Recently Used
-问题定义： [LRU Cache - LeetCode](https://leetcode.com/problems/lru-cache/description/)
+* 含义：Least Recently Used
+* 问题定义： [LRU Cache - LeetCode](https://leetcode.com/problems/lru-cache/description/)
 
 ## 原理
 1）利用 hashMap 和 双向列表
