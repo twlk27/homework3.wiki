@@ -2,7 +2,7 @@
 * 问题定义： [LRU Cache - LeetCode](https://leetcode.com/problems/lru-cache/description/)
 
 ## 原理
-1）利用 hashMap 和 双向列表
+1） 利用 hashMap 和 双向列表
 	* hashMap，按 <k, v> 存放数据，查找效率是 O(1)
 	* 双向列表
 		* 每个节点存 {k, prev, next} 信息
