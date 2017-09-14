@@ -3,12 +3,11 @@
 
 ## 原理
 1） 利用 hashMap 和 双向列表
-
-	* hashMap，按 <k, v> 存放数据，查找效率是 O(1)
-	* 双向列表
-		* 每个节点存 {k, prev, next} 信息
-		* HEAD 和 TAIL 指向头尾两个节点
-		* HEAD 是最近访问的k, TAIL是很久没访问的k
+* hashMap，按 <k, v> 存放数据，查找效率是 O(1)
+* 双向列表
+	* 每个节点存 {k, prev, next} 信息
+	* HEAD 和 TAIL 指向头尾两个节点
+	* HEAD 是最近访问的k, TAIL是很久没访问的k
 
 2） 效率分析
 1. 如果新增一条记录k，则将其插在列表头部
